@@ -1,0 +1,1 @@
+Welcome to the BAAuto wiki! Here you can find the documentation.
