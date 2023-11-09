@@ -8,7 +8,7 @@ This feature allows users to create templates, which are essentially lists of st
 - **Recharge AP**: When enabled, the script will recharge AP when it's low using cafe earnings and task rewards.
 - **Sweep Event Stages**: When enabled, the script will sweep event stages; otherwise, it will ignore them.
 
-Now, let me outline the algorithm for handling Mission/Commissions/Event:
+### Algorithm
 
 - **Queue**: This is a list of lists, where each inner list is structured like ["N", "1-1", 10], representing the mode, stage, and the number of sweeps, respectively.
 - **Templates**: This is a dictionary of strings, each with corresponding values that are lists of lists.
